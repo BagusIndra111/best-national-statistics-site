@@ -29,7 +29,7 @@ export const HEADLINE = {
   gdpPc2024: { value: 4925, unit: "US$", label: "GDP per capita, 2024", source: "World Bank" },
   gdpPpp2024: { value: 4.66, unit: "US$ trillion", label: "GDP (PPP), 2024", source: "World Bank" },
   growth2024: { value: 5.03, unit: "%", label: "Real GDP growth, 2024", source: "BPS / World Bank" },
-  inflation2024: { value: 2.2, unit: "%", label: "Inflation, 2024 avg.", source: "IMF" },
+  inflation2024: { value: 2.2, unit: "%", label: "Inflation, 2024 avg.", source: "World Bank" },
   unemploymentFeb2025: { value: 4.76, unit: "%", label: "Unemployment, Feb 2025", source: "BPS" },
   povertyMar2025: { value: 8.47, unit: "%", label: "Poverty rate, Mar 2025", source: "BPS" },
   hdi2025: { value: 75.90, unit: "points", label: "Human Development Index, 2025", source: "BPS" },
@@ -99,7 +99,7 @@ export const DEMOGRAPHICS = {
 export const ECONOMY_EXTRA = {
   fdi2024: 24.2, // US$ billion (World Bank)
   gdpRank: 16, // world rank by nominal GDP
-  gdpPppPc2024: 16608, // US$ (World Bank)
+  gdpPppPc2024: 16472, // US$ (World Bank)
   populationRank: 4, // world rank by population
 };
 

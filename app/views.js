@@ -43,7 +43,7 @@ export function viewOverview() {
     ${kpi("Population, 2024", "283.5M", "4th in the world · +0.8% a year", "World Bank")}
     ${kpi("GDP, 2024", "$1.40T", "16th largest economy · PPP $4.66T", "World Bank")}
     ${kpi("GDP per capita, 2024", "$4,925", "Upper-middle income", "World Bank")}
-    ${kpi("Real GDP growth, 2024", "5.03%", "10th straight year near 5%", "BPS")}
+    ${kpi("Real GDP growth, 2024", "5.03%", "5%+ in 8 of the last 10 years", "BPS")}
     ${kpi("Poverty, Mar 2025", "8.47%", "23.85 million people — lowest in 20 years", "BPS")}
     ${kpi("HDI, 2025", "75.90", "High human development · life expectancy 74.47 yrs", "BPS")}
   </div>
@@ -114,8 +114,8 @@ export function viewEconomy() {
   return `
   <div class="page-head"><h1>Economy</h1><p>The 16th largest economy in the world — $1.40 trillion in 2024, growing about 5% a year for a decade.</p></div>
   <div class="kpi-grid">
-    ${kpi("GDP, 2024", "$1.40T", "Rp22,134 trillion at the 2024 average rate", "World Bank")}
-    ${kpi("GDP per capita", "$4,925", "PPP per capita: $16,608", "World Bank")}
+    ${kpi("GDP, 2024", "$1.40T", "Rp22,138 trillion at the 2024 average rate", "World Bank")}
+    ${kpi("GDP per capita", "$4,925", "PPP per capita: $16,472", "World Bank")}
     ${kpi("Real growth, 2024", "5.03%", "2025: 5.11% (World Bank)", "BPS")}
     ${kpi("GDP (PPP)", "$4.66T", "7th largest in PPP terms", "World Bank")}
     ${kpi("FDI inflows, 2024", "$24.2B", "Foreign direct investment", "World Bank")}
@@ -138,7 +138,7 @@ export function viewPrices() {
   return `
   <div class="page-head"><h1>Prices &amp; Inflation</h1><p>Inflation has stayed low by historical standards — 2.2% on average in 2024 — while the poverty line tracks what a minimum basket of food and essentials costs.</p></div>
   <div class="kpi-grid">
-    ${kpi("Inflation, 2024", "2.2%", "Yearly average (IMF)", "IMF")}
+    ${kpi("Inflation, 2024", "2.2%", "Yearly average (World Bank)", "World Bank")}
     ${kpi("Poverty line", "Rp609,160", "Per person per month, Mar 2025", "BPS")}
     ${kpi("Gini ratio", "0.363", "Down from 0.375 in Mar 2025", "BPS")}
     ${kpi("Exchange rate", "Rp15,855", "Per US$, 2024 average", "CIA Factbook")}
@@ -146,7 +146,7 @@ export function viewPrices() {
     ${kpi("Real expenditure", "Rp12.8M", "Per person per year, 2025 (adj.)", "BPS")}
   </div>
   ${section("What the poverty line means", "BPS draws the line from the cost of a minimum basket: enough food for 2,100 kcal a day plus a minimum of everything else — transport, housing, clothing, schooling and health. In March 2025 that basket cost Rp609,160 per person per month, about Rp20,305 a day. Anyone spending less is counted poor: 23.85 million people, or 8.47% of the population.", `<p class="card-sub">The line rose 2.34% in the six months to March 2025, mostly on food prices. By the World Bank's $8.30-a-day line for upper-middle-income countries, 64.1% of Indonesians live below it — a reminder that the national line and the international line measure different things.</p>`)}
-  ${section("Inflation in context", "Indonesia's inflation has averaged 2–3% in recent years, inside Bank Indonesia's 2.5% ± 1pp target band. The 2024 average of 2.2% (IMF) compares with 3.7% in 2022, when global energy prices spiked, and 1.57% year-on-year in December 2024 (BPS) — the lowest December reading in years.", `<p class="card-sub">Prices the statistics track: the consumer price index (CPI) covers 90 cities and 11 expenditure groups — food, housing, transport, health, education and more — surveyed every month by BPS.</p>`)}`;
+  ${section("Inflation in context", "Indonesia's inflation has averaged 2–3% in recent years, inside Bank Indonesia's 2.5% ± 1pp target band. The 2024 average of 2.2% (World Bank) compares with 4.2% in 2022, when global energy prices spiked, 3.7% in 2023, and 1.57% year-on-year in December 2024 (BPS) — the lowest December reading in years.", `<p class="card-sub">Prices the statistics track: the consumer price index (CPI) covers 90 cities and 11 expenditure groups — food, housing, transport, health, education and more — surveyed every month by BPS.</p>`)}`;
 }
 
 // ---------------- Employment ----------------
@@ -219,7 +219,7 @@ export function viewAbout() {
     <li><strong>Unemployment counts only the jobless.</strong> The open unemployment rate (4.76%, Feb 2025) excludes informal and part-time work — see the Employment page.</li>
     <li><strong>Rounding.</strong> Figures are rounded for display; underlying values are kept to one decimal in the data file.</li>
   </ul>`)}
-  ${section("How to use this site", "Every page is linked from the navigation above. Charts respond to the year buttons on the Economy page, the $/Rp toggle converts GDP figures at the 2024 average rate (Rp15,855 per US$), and the Provinces page lets you search, sort and compare up to three provinces. The site works offline — save the folder and open <code>index.html</code> in any browser.", "")}`;
+  ${section("How to use this site", "Every page is linked from the navigation above. The $/Rp toggle on the Economy page converts GDP figures at the 2024 average rate (Rp15,855 per US$), and the Provinces page lets you search, sort and compare up to three provinces. The site works offline — save the folder and open <code>index.html</code> in any browser.", "")}`;
 }
 
 export const VIEWS = {
